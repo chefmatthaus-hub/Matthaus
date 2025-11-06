@@ -1,0 +1,34 @@
+body {
+  background-image: url(5399717.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.headingOne {
+  text-align: center;
+  padding-top: 8px;
+  color: rgba(249, 249, 252, 0.493);
+}
+
+table {
+  text-align: center;
+}
+
+td {
+  padding-top: 6px;
+  font-style: italic;
+  font-weight: 600;
+  color: rgba(249, 249, 252, 0.493);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="reType"] {
+  width: 250px;
+  box-sizing: content-box;
+  margin: 0 auto;
+  text-align: center;
+}

@@ -1,0 +1,72 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-image: url(5399717.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: auto;
+  padding: auto;
+}
+
+.headingOne {
+  color: rgba(249, 249, 252, 0.493);
+  font-style: italic;
+  font-size: 30px;
+  text-align: center;
+  padding-top: 8px;
+  border: 4px;
+}
+
+.headingTwo {
+  text-align: center;
+  font-size: 13px;
+  font-style: italic;
+  border: 4px;
+  color: rgba(247, 51, 51, 0.678);
+}
+
+.headingSix {
+  color: rgba(249, 249, 252, 0.493);
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+td {
+  font-style: italic;
+  font-weight: 600;
+  color: rgba(249, 249, 252, 0.493);
+}
+
+input[type="name"],
+input[type="surname"],
+input[type="number"],
+input[type="date"],
+input[type="memberNumber"],
+input[type="email"],
+input[type="address"] {
+  width: 250px;
+  box-sizing: content-box;
+  margin: 0px;
+  text-align: center;
+}
+
+input[type="memberGender"],
+input[type="gender"],
+input[type="select"],
+input[type="male"],
+input[type="female"],
+input[type="shame"] {
+  width: 250px;
+  box-sizing: border-box;
+  margin: 0px;
+  text-align: center;
+}
+
+.submit {
+  text-align: center;
+}
+
+.return {
+  text-align: center;
+}

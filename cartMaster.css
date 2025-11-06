@@ -1,0 +1,17 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-image: url(cubes.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: auto;
+  padding: auto;
+}
+
+.shopNow {
+  color: rgba(65, 65, 141, 0.527);
+  text-align: center;
+  font-style: italic;
+  padding: 40px;
+}
